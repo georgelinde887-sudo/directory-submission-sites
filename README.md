@@ -244,3 +244,4 @@
 | AwesomeIndie | 9 | https://awesomeindie.com | Free |
 | ProfitHunt | 6 | https://profithunt.co | Free |
 | Peer List | - | https://peerlist.io/ | Free |
+| Findstack | - | https://www.findstack.com/products/add/new | Free |
